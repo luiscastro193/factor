@@ -2,11 +2,6 @@
 	font-family: InterVariable, sans-serif;
 }
 
-body {
-	background-color: black;
-	filter: invert(1);
-}
-
 select {
 	display: block;
 	margin: 1em 0;
